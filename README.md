@@ -17,7 +17,7 @@
 
 ## Node Requirements
 
-Node 18
+Node 24 (see `.nvmrc`). Node 20 and 22 also build.
 
 ## Resources
 
